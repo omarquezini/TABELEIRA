@@ -1,0 +1,30 @@
+table {
+    background-color: rgba(156, 255, 8, 0.671);
+    text-decoration-style: solid;
+    border-radius: 0%;
+    text-align: center;
+    width: 1000px;
+    
+}
+img {
+    border-radius: 100%;
+    border-color: rgba(0, 0, 0, 0);
+    width: 500px;
+    
+}
+thead {
+    background-color: rgb(90, 212, 59);
+}
+tbody {
+    background-color: rgba(21, 230, 167, 0.349);
+}
+body {
+  background-image: url('jojo.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+  margin: 500px;
+}
+
+
